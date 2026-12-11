@@ -67,4 +67,5 @@
   --size-form-textarea: 10rem;
   --size-detail: 56rem;
   --size-date-column-mobile: 6rem;
+  --search-control-offset: calc(var(--font-size-base) * var(--line-height-body) + var(--space-2));
 }

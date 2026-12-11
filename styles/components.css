@@ -109,12 +109,16 @@
 
 .search-row {
   display: flex;
-  align-items: end;
+  align-items: flex-start;
   gap: var(--space-3);
 }
 
 .search-field {
   flex: 1;
+}
+
+.search-row > .btn {
+  margin-top: var(--search-control-offset);
 }
 
 .search-field label,
@@ -461,6 +465,11 @@
   .search-row {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .search-row > .btn {
+    align-self: stretch;
+    margin-top: 0;
   }
 
   .event-card {

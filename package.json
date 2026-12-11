@@ -1,0 +1,10 @@
+{
+  "name": "dans-mon-coin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "test": "node --test",
+    "lint": "node --check scripts/core.mjs && node --check scripts/app.js"
+  }
+}

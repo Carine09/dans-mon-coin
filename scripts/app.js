@@ -807,6 +807,7 @@ async function loadEvents() {
     state.loadError = true;
   } finally {
     state.loading = false;
+      updateFavoriteCount();
     render();
   }
 }
